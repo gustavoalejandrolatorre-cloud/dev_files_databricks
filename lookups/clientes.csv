@@ -1,0 +1,61 @@
+id_cliente,razon_social,email,telefono,provincia,condicion_iva,fecha_alta,estado
+CLI001,Comercial Centro SA,compras001@example.com,11-5555-0001,Neuquén,Monotributo,2019-11-07,ACTIVO
+CLI002,Distribuidora Norte SA,compras002@example.com,11-5555-0002,Mendoza,Monotributo,2018-06-10,ACTIVO
+CLI003,Tecno Andino SAS,compras003@example.com,11-5555-0003,Neuquén,Monotributo,2021-10-25,ACTIVO
+CLI004,Frigorífico Cuyo SAS,compras004@example.com,11-5555-0004,Mendoza,Exento,2023-02-12,ACTIVO
+CLI005,Industrias Federal SA,compras005@example.com,11-5555-0005,Santa Fe,Monotributo,2025-10-26,ACTIVO
+CLI006,Comercial Pampa SA,compras006@example.com,11-5555-0006,Tucumán,Exento,2021-06-22,INACTIVO
+CLI007,Logística del Sur SAS,compras007@example.com,11-5555-0007,Mendoza,Monotributo,2026-01-14,ACTIVO
+CLI008,Frigorífico del Sur SAS,compras008@example.com,11-5555-0008,Santa Fe,Responsable Inscripto,2023-03-07,ACTIVO
+CLI009,AgroSur del Plata SA,compras009@example.com,11-5555-0009,Neuquén,Responsable Inscripto,2023-07-16,ACTIVO
+CLI010,Tecno del Sur SA,compras010@example.com,11-5555-0010,Santa Fe,Responsable Inscripto,2020-10-11,ACTIVO
+CLI011,Logística Litoral SRL,compras011@example.com,11-5555-0011,Mendoza,Responsable Inscripto,2019-11-13,ACTIVO
+CLI012,Comercial Norte SRL,compras012@example.com,11-5555-0012,Neuquén,Monotributo,2019-07-15,ACTIVO
+CLI013,Frigorífico Pampa SAS,compras013@example.com,11-5555-0013,Santa Fe,Exento,2022-08-29,ACTIVO
+CLI014,Comercial Andino SAS,compras014@example.com,11-5555-0014,Mendoza,Responsable Inscripto,2019-09-11,ACTIVO
+CLI015,Industrias Litoral SA,compras015@example.com,11-5555-0015,Córdoba,Responsable Inscripto,2025-05-21,ACTIVO
+CLI016,Frigorífico Federal SA,compras016@example.com,11-5555-0016,Mendoza,Exento,2020-01-17,ACTIVO
+CLI017,Logística Norte SRL,compras017@example.com,11-5555-0017,Buenos Aires,Responsable Inscripto,2022-09-13,ACTIVO
+CLI018,Industrias Pampa SRL,compras018@example.com,11-5555-0018,Neuquén,Exento,2021-07-29,ACTIVO
+CLI019,AgroSur Norte SAS,compras019@example.com,11-5555-0019,Neuquén,Exento,2025-05-06,ACTIVO
+CLI020,AgroSur Andino SRL,compras020@example.com,11-5555-0020,Tucumán,Exento,2022-05-27,ACTIVO
+CLI021,Logística Federal SRL,compras021@example.com,11-5555-0021,Mendoza,Responsable Inscripto,2023-05-27,ACTIVO
+CLI022,Logística Cuyo SA,compras022@example.com,11-5555-0022,Córdoba,Responsable Inscripto,2020-05-05,ACTIVO
+CLI023,AgroSur Centro SA,compras023@example.com,11-5555-0023,Buenos Aires,Monotributo,2024-09-26,ACTIVO
+CLI024,Frigorífico Andino SA,compras024@example.com,11-5555-0024,Buenos Aires,Exento,2019-09-12,ACTIVO
+CLI025,Tecno Federal SA,compras025@example.com,11-5555-0025,Santa Fe,Exento,2018-04-15,ACTIVO
+CLI026,Distribuidora Cuyo SA,compras026@example.com,11-5555-0026,Neuquén,Monotributo,2019-09-01,ACTIVO
+CLI027,Tecno Pampa SRL,compras027@example.com,11-5555-0027,Neuquén,Monotributo,2023-04-27,ACTIVO
+CLI028,Tecno Centro SA,compras028@example.com,11-5555-0028,Mendoza,Monotributo,2023-05-22,ACTIVO
+CLI029,Logística Pampa SRL,compras029@example.com,11-5555-0029,Buenos Aires,Responsable Inscripto,2019-02-23,ACTIVO
+CLI030,AgroSur Patagónica SAS,compras030@example.com,11-5555-0030,Santa Fe,Monotributo,2025-10-05,ACTIVO
+CLI031,Tecno Patagónica SAS,compras031@example.com,11-5555-0031,Buenos Aires,Responsable Inscripto,2023-12-04,ACTIVO
+CLI032,Logística Andino SA,compras032@example.com,11-5555-0032,Tucumán,Exento,2018-04-21,ACTIVO
+CLI033,Industrias Andino SRL,compras033@example.com,11-5555-0033,Tucumán,Responsable Inscripto,2025-10-22,ACTIVO
+CLI034,Industrias del Plata SAS,compras034@example.com,11-5555-0034,Santa Fe,Responsable Inscripto,2021-12-27,ACTIVO
+CLI035,Comercial Patagónica SAS,compras035@example.com,11-5555-0035,Neuquén,Exento,2021-09-12,ACTIVO
+CLI036,Tecno Litoral SAS,compras036@example.com,11-5555-0036,Córdoba,Responsable Inscripto,2022-06-30,ACTIVO
+CLI037,Industrias del Sur SA,compras037@example.com,11-5555-0037,Neuquén,Monotributo,2021-12-27,ACTIVO
+CLI038,Industrias Patagónica SA,compras038@example.com,11-5555-0038,Santa Fe,Monotributo,2020-11-27,ACTIVO
+CLI039,Laboratorio del Plata SAS,compras039@example.com,11-5555-0039,Neuquén,Monotributo,2023-01-06,ACTIVO
+CLI040,Frigorífico Litoral SRL,compras040@example.com,11-5555-0040,Buenos Aires,Responsable Inscripto,2019-02-23,ACTIVO
+CLI041,Industrias Centro SRL,compras041@example.com,11-5555-0041,Córdoba,Monotributo,2020-04-17,ACTIVO
+CLI042,Logística del Plata SAS,compras042@example.com,11-5555-0042,Neuquén,Responsable Inscripto,2023-05-18,ACTIVO
+CLI043,AgroSur del Sur SAS,compras043@example.com,11-5555-0043,Buenos Aires,Exento,2019-05-07,ACTIVO
+CLI044,Industrias Norte SAS,compras044@example.com,11-5555-0044,Córdoba,Monotributo,2020-01-02,ACTIVO
+CLI045,Comercial Cuyo SAS,compras045@example.com,11-5555-0045,Santa Fe,Responsable Inscripto,2026-02-04,ACTIVO
+CLI046,Distribuidora Pampa SRL,compras046@example.com,11-5555-0046,Mendoza,Exento,2018-12-14,ACTIVO
+CLI047,Comercial del Plata SA,compras047@example.com,11-5555-0047,Córdoba,Responsable Inscripto,2019-09-12,INACTIVO
+CLI048,Laboratorio Cuyo SRL,compras048@example.com,11-5555-0048,Tucumán,Responsable Inscripto,2024-11-10,INACTIVO
+CLI049,Logística Centro SRL,compras049@example.com,11-5555-0049,Tucumán,Monotributo,2019-10-01,ACTIVO
+CLI050,Laboratorio del Sur SAS,compras050@example.com,11-5555-0050,Córdoba,Responsable Inscripto,2018-02-28,ACTIVO
+CLI051,Laboratorio Patagónica SAS,compras051@example.com,11-5555-0051,Tucumán,Responsable Inscripto,2022-11-12,ACTIVO
+CLI052,Laboratorio Federal SA,compras052@example.com,11-5555-0052,Buenos Aires,Monotributo,2020-05-21,ACTIVO
+CLI053,Frigorífico Patagónica SAS,compras053@example.com,11-5555-0053,Córdoba,Exento,2021-08-28,ACTIVO
+CLI054,Laboratorio Litoral SAS,compras054@example.com,11-5555-0054,Mendoza,Responsable Inscripto,2018-09-07,ACTIVO
+CLI055,Tecno Norte SRL,compras055@example.com,11-5555-0055,Tucumán,Exento,2023-10-18,ACTIVO
+CLI056,AgroSur Litoral SAS,compras056@example.com,11-5555-0056,Córdoba,Exento,2019-09-14,ACTIVO
+CLI057,Industrias Cuyo SAS,compras057@example.com,11-5555-0057,Buenos Aires,Monotributo,2020-01-21,INACTIVO
+CLI058,Frigorífico del Plata SA,compras058@example.com,11-5555-0058,Córdoba,Responsable Inscripto,2019-08-03,ACTIVO
+CLI059,Laboratorio Pampa SAS,compras059@example.com,11-5555-0059,Tucumán,Responsable Inscripto,2024-03-29,ACTIVO
+CLI060,Distribuidora Andino SRL,compras060@example.com,11-5555-0060,Tucumán,Exento,2023-12-14,ACTIVO

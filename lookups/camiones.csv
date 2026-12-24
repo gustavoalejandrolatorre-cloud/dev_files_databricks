@@ -1,0 +1,101 @@
+id_truck,patente,marca,modelo,anio,capacidad_kg,tipo_carroceria,base_operativa
+TRK001,AF814DM,Volvo,FH 460,2019,30000,Portacontenedor,Buenos Aires
+TRK002,AG448GF,Scania,R450,2019,24000,Cisterna,Rosario
+TRK003,AD690KE,Scania,R450,2017,24000,Refrigerado,Córdoba
+TRK004,AG720BC,Mercedes-Benz,Actros 2645,2026,30000,Refrigerado,Córdoba
+TRK005,AG412FF,Iveco,S-Way 480,2026,30000,Seco,Córdoba
+TRK006,AE370MC,Scania,R450,2018,24000,Refrigerado,Buenos Aires
+TRK007,AG398BE,Scania,R450,2017,24000,Cisterna,Córdoba
+TRK008,AE370JF,Mercedes-Benz,Actros 2645,2026,30000,Refrigerado,Rosario
+TRK009,AF946GH,Scania,R450,2019,24000,Seco,Buenos Aires
+TRK010,AF549HK,Mercedes-Benz,Actros 2645,2018,28000,Cisterna,Córdoba
+TRK011,AG548MG,Iveco,S-Way 480,2018,30000,Seco,Rosario
+TRK012,AE790HA,Mercedes-Benz,Actros 2645,2026,30000,Seco,Córdoba
+TRK013,AE581GK,Mercedes-Benz,Actros 2645,2025,30000,Portacontenedor,Rosario
+TRK014,AG193MF,Volvo,FH 460,2024,28000,Portacontenedor,Rosario
+TRK015,AF521JL,Mercedes-Benz,Actros 2645,2024,28000,Portacontenedor,Córdoba
+TRK016,AF218FD,Scania,R450,2023,30000,Seco,Córdoba
+TRK017,AF737EC,Iveco,S-Way 480,2024,30000,Portacontenedor,Buenos Aires
+TRK018,AF548DB,Volvo,FH 460,2024,24000,Seco,Córdoba
+TRK019,AD665JD,Volvo,FH 460,2023,24000,Refrigerado,Buenos Aires
+TRK020,AE610MH,Iveco,S-Way 480,2021,30000,Cisterna,Rosario
+TRK021,AE492MC,Iveco,S-Way 480,2020,30000,Refrigerado,Buenos Aires
+TRK022,AF906KL,Mercedes-Benz,Actros 2645,2025,28000,Seco,Rosario
+TRK023,AG986LG,Mercedes-Benz,Actros 2645,2019,28000,Portacontenedor,Rosario
+TRK024,AG429GG,Mercedes-Benz,Actros 2645,2020,30000,Refrigerado,Córdoba
+TRK025,AD425CK,Iveco,S-Way 480,2024,30000,Portacontenedor,Rosario
+TRK026,AF990FA,Volvo,FH 460,2018,28000,Seco,Córdoba
+TRK027,AE176AB,Iveco,S-Way 480,2024,28000,Cisterna,Córdoba
+TRK028,AG424HL,Iveco,S-Way 480,2024,30000,Seco,Córdoba
+TRK029,AF332CJ,Scania,R450,2018,28000,Seco,Córdoba
+TRK030,AD147FJ,Scania,R450,2022,24000,Cisterna,Rosario
+TRK031,AG679FC,Mercedes-Benz,Actros 2645,2019,24000,Refrigerado,Buenos Aires
+TRK032,AE337HC,Iveco,S-Way 480,2024,30000,Cisterna,Rosario
+TRK033,AG394JL,Mercedes-Benz,Actros 2645,2025,24000,Seco,Rosario
+TRK034,AG806MD,Mercedes-Benz,Actros 2645,2021,28000,Cisterna,Buenos Aires
+TRK035,AG685LB,Iveco,S-Way 480,2022,30000,Cisterna,Córdoba
+TRK036,AG381AK,Mercedes-Benz,Actros 2645,2017,30000,Seco,Córdoba
+TRK037,AE721KL,Iveco,S-Way 480,2022,24000,Refrigerado,Córdoba
+TRK038,AE743JJ,Mercedes-Benz,Actros 2645,2018,30000,Seco,Rosario
+TRK039,AE192AE,Iveco,S-Way 480,2021,28000,Portacontenedor,Buenos Aires
+TRK040,AF643BG,Volvo,FH 460,2025,28000,Refrigerado,Rosario
+TRK041,AF923MD,Iveco,S-Way 480,2018,28000,Seco,Buenos Aires
+TRK042,AG966LJ,Volvo,FH 460,2025,28000,Seco,Rosario
+TRK043,AF788DB,Scania,R450,2021,30000,Portacontenedor,Córdoba
+TRK044,AD734BC,Mercedes-Benz,Actros 2645,2025,28000,Refrigerado,Córdoba
+TRK045,AF764HF,Scania,R450,2023,24000,Refrigerado,Buenos Aires
+TRK046,AD340DF,Scania,R450,2025,24000,Portacontenedor,Rosario
+TRK047,AG701JJ,Mercedes-Benz,Actros 2645,2019,28000,Seco,Rosario
+TRK048,AF322MD,Iveco,S-Way 480,2024,28000,Refrigerado,Rosario
+TRK049,AF162ME,Scania,R450,2023,28000,Refrigerado,Buenos Aires
+TRK050,AD151BC,Iveco,S-Way 480,2022,24000,Refrigerado,Córdoba
+TRK051,AE700AK,Volvo,FH 460,2020,24000,Cisterna,Buenos Aires
+TRK052,AE653DM,Scania,R450,2021,24000,Seco,Córdoba
+TRK053,AE702BE,Scania,R450,2022,24000,Refrigerado,Rosario
+TRK054,AD863BF,Scania,R450,2018,28000,Portacontenedor,Rosario
+TRK055,AD844FC,Scania,R450,2025,28000,Portacontenedor,Córdoba
+TRK056,AG536AF,Scania,R450,2018,28000,Portacontenedor,Buenos Aires
+TRK057,AE381DB,Scania,R450,2026,30000,Cisterna,Rosario
+TRK058,AD912FH,Mercedes-Benz,Actros 2645,2018,30000,Refrigerado,Rosario
+TRK059,AG508LE,Iveco,S-Way 480,2023,30000,Seco,Rosario
+TRK060,AE803DD,Iveco,S-Way 480,2024,24000,Seco,Buenos Aires
+TRK061,AF931FJ,Scania,R450,2019,30000,Seco,Córdoba
+TRK062,AG988JE,Mercedes-Benz,Actros 2645,2017,28000,Cisterna,Rosario
+TRK063,AG329GC,Scania,R450,2018,28000,Cisterna,Buenos Aires
+TRK064,AD723GK,Mercedes-Benz,Actros 2645,2021,24000,Refrigerado,Rosario
+TRK065,AE990ME,Mercedes-Benz,Actros 2645,2019,30000,Portacontenedor,Buenos Aires
+TRK066,AD864JM,Volvo,FH 460,2025,24000,Portacontenedor,Rosario
+TRK067,AF895EE,Iveco,S-Way 480,2026,30000,Seco,Buenos Aires
+TRK068,AD378BH,Volvo,FH 460,2024,30000,Portacontenedor,Rosario
+TRK069,AD453EC,Iveco,S-Way 480,2023,24000,Cisterna,Córdoba
+TRK070,AE504GD,Iveco,S-Way 480,2026,24000,Seco,Buenos Aires
+TRK071,AF396MK,Mercedes-Benz,Actros 2645,2022,24000,Seco,Rosario
+TRK072,AE612CE,Iveco,S-Way 480,2025,30000,Cisterna,Buenos Aires
+TRK073,AD570LA,Iveco,S-Way 480,2018,28000,Portacontenedor,Córdoba
+TRK074,AD514JF,Iveco,S-Way 480,2017,28000,Refrigerado,Córdoba
+TRK075,AD547KM,Iveco,S-Way 480,2018,24000,Portacontenedor,Córdoba
+TRK076,AF863GE,Iveco,S-Way 480,2022,24000,Cisterna,Buenos Aires
+TRK077,AE894GB,Scania,R450,2022,28000,Refrigerado,Buenos Aires
+TRK078,AE878BC,Scania,R450,2018,24000,Portacontenedor,Rosario
+TRK079,AF984JL,Iveco,S-Way 480,2022,24000,Portacontenedor,Buenos Aires
+TRK080,AF705FD,Iveco,S-Way 480,2017,28000,Seco,Rosario
+TRK081,AF178FA,Iveco,S-Way 480,2018,30000,Portacontenedor,Rosario
+TRK082,AE429FK,Scania,R450,2026,28000,Refrigerado,Buenos Aires
+TRK083,AF831BL,Iveco,S-Way 480,2018,30000,Refrigerado,Buenos Aires
+TRK084,AE472JM,Volvo,FH 460,2022,28000,Portacontenedor,Rosario
+TRK085,AF167JA,Mercedes-Benz,Actros 2645,2022,24000,Portacontenedor,Rosario
+TRK086,AE441JH,Mercedes-Benz,Actros 2645,2018,30000,Refrigerado,Rosario
+TRK087,AG232MJ,Mercedes-Benz,Actros 2645,2026,30000,Seco,Rosario
+TRK088,AE786HD,Iveco,S-Way 480,2025,24000,Portacontenedor,Córdoba
+TRK089,AE449AD,Mercedes-Benz,Actros 2645,2024,24000,Refrigerado,Buenos Aires
+TRK090,AD619AL,Volvo,FH 460,2025,30000,Seco,Córdoba
+TRK091,AG257LH,Mercedes-Benz,Actros 2645,2019,24000,Refrigerado,Córdoba
+TRK092,AE554AE,Iveco,S-Way 480,2026,28000,Portacontenedor,Buenos Aires
+TRK093,AG955DK,Volvo,FH 460,2020,28000,Portacontenedor,Rosario
+TRK094,AG265KG,Mercedes-Benz,Actros 2645,2020,30000,Refrigerado,Rosario
+TRK095,AD828HL,Scania,R450,2025,24000,Cisterna,Buenos Aires
+TRK096,AE950DL,Volvo,FH 460,2023,24000,Refrigerado,Rosario
+TRK097,AG614ME,Mercedes-Benz,Actros 2645,2022,24000,Portacontenedor,Buenos Aires
+TRK098,AD959CD,Mercedes-Benz,Actros 2645,2022,24000,Refrigerado,Buenos Aires
+TRK099,AE877MF,Mercedes-Benz,Actros 2645,2024,28000,Seco,Buenos Aires
+TRK100,AG213DL,Scania,R450,2021,24000,Cisterna,Buenos Aires
