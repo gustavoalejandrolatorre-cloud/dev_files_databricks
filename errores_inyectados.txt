@@ -1,0 +1,54 @@
+viaje_sensor tanda 1, línea 57: velocidad negativa
+viaje_sensor tanda 1, línea 8: velocidad imposible
+viaje_sensor tanda 1, línea 72: rpm fuera de rango
+viaje_sensor tanda 1, línea 15: id_viaje vacío
+viaje_sensor tanda 1, línea 121: viaje inexistente
+viaje_sensor tanda 1, línea 136: latitud en 0
+viaje_sensor tanda 1, línea 92: formato de hora distinto
+viaje_sensor tanda 1: 3 líneas duplicadas al final
+viaje_sensor tanda 2, línea 71: velocidad negativa
+viaje_sensor tanda 2, línea 58: velocidad imposible
+viaje_sensor tanda 2, línea 50: rpm fuera de rango
+viaje_sensor tanda 2, línea 117: id_viaje vacío
+viaje_sensor tanda 2, línea 104: viaje inexistente
+viaje_sensor tanda 2, línea 148: latitud en 0
+viaje_sensor tanda 2, línea 2: formato de hora distinto
+viaje_sensor tanda 2: 3 líneas duplicadas al final
+viaje_sensor tanda 3, línea 49: velocidad negativa
+viaje_sensor tanda 3, línea 77: velocidad imposible
+viaje_sensor tanda 3, línea 100: rpm fuera de rango
+viaje_sensor tanda 3, línea 28: id_viaje vacío
+viaje_sensor tanda 3, línea 92: viaje inexistente
+viaje_sensor tanda 3, línea 125: latitud en 0
+viaje_sensor tanda 3, línea 22: formato de hora distinto
+viaje_sensor tanda 3: 3 líneas duplicadas al final
+viaje_sensor tanda 4, línea 140: velocidad negativa
+viaje_sensor tanda 4, línea 114: velocidad imposible
+viaje_sensor tanda 4, línea 89: rpm fuera de rango
+viaje_sensor tanda 4, línea 104: id_viaje vacío
+viaje_sensor tanda 4, línea 51: viaje inexistente
+viaje_sensor tanda 4, línea 78: latitud en 0
+viaje_sensor tanda 4, línea 22: formato de hora distinto
+viaje_sensor tanda 4: 3 líneas duplicadas al final
+viaje_sensor tanda 5, línea 42: velocidad negativa
+viaje_sensor tanda 5, línea 51: velocidad imposible
+viaje_sensor tanda 5, línea 123: rpm fuera de rango
+viaje_sensor tanda 5, línea 69: id_viaje vacío
+viaje_sensor tanda 5, línea 31: viaje inexistente
+viaje_sensor tanda 5, línea 108: latitud en 0
+viaje_sensor tanda 5, línea 126: formato de hora distinto
+viaje_sensor tanda 5: 3 líneas duplicadas al final
+viaje_sensor tanda 5: línea 21 es JSON corrupto (las líneas posteriores se corren en 1)
+viaje_sensor tanda 6, línea 10: velocidad negativa
+viaje_sensor tanda 6, línea 61: velocidad imposible
+viaje_sensor tanda 6, línea 113: rpm fuera de rango
+viaje_sensor tanda 6, línea 117: id_viaje vacío
+viaje_sensor tanda 6, línea 30: viaje inexistente
+viaje_sensor tanda 6, línea 6: latitud en 0
+viaje_sensor tanda 6, línea 128: formato de hora distinto
+viaje_sensor tanda 6: 3 líneas duplicadas al final
+encomiendas 22/12: fila 9 viaje inexistente, 16 peso negativo, 20 contenido vacío, 32 fecha vacía, 2 duplicados al final
+viajes 22/12: fila 5 estado mal escrito, 12 chofer inexistente, 27 camión vacío, 2 duplicados al final
+encomiendas 23/12: fila 9 viaje inexistente, 16 peso negativo, 20 contenido vacío, 32 fecha vacía, 2 duplicados al final
+viajes 23/12: fila 5 estado mal escrito, 12 chofer inexistente, 27 camión vacío, 2 duplicados al final
+viaje_sensor: T2 agrega temperatura_motor; T3 neumaticos y km_totales a veces texto; T4 y T6 ultimo_service (dd/mm/yyyy) y a veces falta combustible_pct; T5 y T6 alertas; T5 a veces usa Estado_Camion
